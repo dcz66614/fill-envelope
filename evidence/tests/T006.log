@@ -1,0 +1,18 @@
+$ python3 oracle/tick_grid_oracle.py --self-test
+PASS FE-C
+PASS FE-A
+PASS FE-E
+PASS FE-F
+PASS Open OCO tie
+PASS Exact decimal units
+exit 0 (expected 0)
+
+$ python3 oracle/tick_grid_oracle.py --request fixtures/presets/FE-C.json
+{"terminals": [{"entryFilled": true, "entryPrice": "102", "exitKind": "STOP", "exitPrice": "99", "pnl": "-3"}, {"entryFilled": true, "entryPrice": "102", "exitKind": "TAKE_PROFIT", "exitPrice": "104", "pnl": "2"}], "envelope": {"min": "-3", "max": "2"}, "fillRanges": {"ENTRY-1": {"minPrice": "102", "maxPrice": "102", "minQuantity": "1", "maxQuantity": "1"}, "STOP": {"minPrice": "99", "maxPrice": "99", "minQuantity": "0", "maxQuantity": "1"}, "TAKE_PROFIT": {"minPrice": "104", "maxPrice": "104", "minQuantity": "0", "maxQuantity": "1"}}}
+exit 0 (expected 0)
+
+$ python3 oracle/tick_grid_oracle.py --request /tmp/tmp1ge9gppx/malformed.json
+usage: tick_grid_oracle.py [-h]
+                           (--self-test | --request REQUEST | --batch BATCH)
+tick_grid_oracle.py: error: Expecting value: line 1 column 8 (char 7)
+exit 2 (expected 2)

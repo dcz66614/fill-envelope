@@ -1,0 +1,18 @@
+
+> fill-envelope@0.1.0 typecheck
+> tsc --noEmit
+
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/worker
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t008
+
+ ✓ tests/worker/protocol.test.ts (7 tests) 17ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  18:38:51
+   Duration  813ms (transform 179ms, setup 0ms, collect 215ms, tests 17ms, environment 0ms, prepare 142ms)
+

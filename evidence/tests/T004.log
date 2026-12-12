@@ -1,0 +1,21 @@
+2026-12-12T18:18:47Z
+/home/hatch/workspace/p047-establishment-t001
+94e934e565a401633f88d199ec0a7f872f059a49
+
+$ npm test -- --run tests/core/transitions.test.ts
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/core/transitions.test.ts
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t001
+
+ ✓ tests/core/transitions.test.ts (22 tests) 13ms
+
+ Test Files  1 passed (1)
+      Tests  22 passed (22)
+   Start at  18:18:47
+   Duration  922ms (transform 160ms, setup 0ms, collect 197ms, tests 13ms, environment 0ms, prepare 265ms)
+
+
+exit=0

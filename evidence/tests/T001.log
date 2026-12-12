@@ -1,0 +1,90 @@
+2026-12-12T18:13:36Z
+/home/hatch/workspace/p047-establishment-t001
+ff2f96fc9381bb4cc3c8aacd05031c560f3c5d6f
+
+$ npm ci
+
+added 63 packages in 3s
+
+15 packages are looking for funding
+  run `npm fund` for details
+
+exit=0
+
+$ npm run typecheck
+
+> fill-envelope@0.1.0 typecheck
+> tsc --noEmit
+
+
+exit=0
+
+$ npm run build
+
+> fill-envelope@0.1.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.32 kB │ gzip:  0.23 kB
+dist/assets/index-u3u8rWzU.js  193.17 kB │ gzip: 60.60 kB
+✓ built in 3.14s
+
+exit=0
+
+$ npm run verify:release
+
+> fill-envelope@0.1.0 verify:release
+> node scripts/verify_release.mjs
+
+
+exit=0
+
+$ npm exec -- playwright install --list
+
+Playwright version: 1.61.0
+  Browsers:
+    /home/hatch/.cache/ms-playwright/chromium-1228
+    /home/hatch/.cache/ms-playwright/chromium_headless_shell-1228
+    /home/hatch/.cache/ms-playwright/ffmpeg-1011
+  References:
+    /home/hatch/workspace/ai-bounty-factory/targets/T-022H-cloudflare/audit/workers-sdk/node_modules/.pnpm/playwright-core@1.61.0/node_modules/playwright-core
+
+Playwright version: 1.64.1
+  Browsers:
+    /home/hatch/.cache/ms-playwright/chromium-1248
+    /home/hatch/.cache/ms-playwright/chromium_headless_shell-1248
+    /home/hatch/.cache/ms-playwright/ffmpeg-1013
+  References:
+    /home/hatch/workspace/p010-r2-check/src/node_modules/playwright-core
+
+Playwright version: 1.65.0
+  Browsers:
+    /home/hatch/.cache/ms-playwright/chromium-1254
+    /home/hatch/.cache/ms-playwright/chromium_headless_shell-1254
+    /home/hatch/.cache/ms-playwright/ffmpeg-1013
+  References:
+    /home/hatch/workspace/p013-tradeoff-desk/node_modules/playwright-core
+    /home/hatch/workspace/turnkeep-work/ui/node_modules/playwright-core
+
+Playwright version: 1.65.1
+  Browsers:
+    /home/hatch/.cache/ms-playwright/chromium-1255
+    /home/hatch/.cache/ms-playwright/chromium_headless_shell-1255
+    /home/hatch/.cache/ms-playwright/ffmpeg-1013
+  References:
+    /home/hatch/workspace/p029-tablefork/node_modules/playwright-core
+
+Playwright version: 1.65.2
+  Browsers:
+    /home/hatch/.cache/ms-playwright/chromium-1255
+    /home/hatch/.cache/ms-playwright/chromium_headless_shell-1255
+    /home/hatch/.cache/ms-playwright/ffmpeg-1013
+  References:
+    /home/hatch/workspace/projects/P038-tokenroute/node_modules/playwright-core
+    /home/hatch/workspace/projects/P039-schema-witness/node_modules/playwright-core
+
+exit=0

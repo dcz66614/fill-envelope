@@ -1,0 +1,88 @@
+$ python3 scripts/generate_scenarios.py
+Generated 100 scenarios with seed 20261212
+809be698dcd0b4a4af31ee892e83796f331676ffaaa00a7953d036ffd98ab5b2  scenarios-100.json
+exit 0
+
+Regeneration reproduced the fixture byte for byte.
+
+$ sha256sum -c scenarios-100.sha256 (cwd fixtures/generated)
+scenarios-100.json: OK
+exit 0
+
+$ python3 oracle/tick_grid_oracle.py --self-test
+PASS FE-C
+PASS FE-A
+PASS FE-E
+PASS FE-F
+PASS Open OCO tie
+PASS Exact decimal units
+exit 0
+
+$ npm run typecheck
+
+> fill-envelope@0.1.0 typecheck
+> tsc --noEmit
+exit 0
+
+$ npm test -- --run tests/core/oracle-parity.test.ts
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/core/oracle-parity.test.ts
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t006
+
+ ✓ tests/core/oracle-parity.test.ts (103 tests) 837ms
+
+ Test Files  1 passed (1)
+      Tests  103 passed (103)
+   Start at  18:34:04
+   Duration  3.00s (transform 589ms, setup 0ms, collect 709ms, tests 837ms, environment 0ms, prepare 615ms)
+exit 0
+
+$ python3 scripts/run_oracle.py --fixtures fixtures/generated/scenarios-100.json
+Parsed stdout JSON: 100 results, S001 envelope {'min': '-3', 'max': '2'}
+Oracle: 100 scenarios, 111 terminal signatures
+exit 0
+
+$ python3 scripts/run_oracle.py --fixtures fixtures/generated/scenarios-100.json --out /tmp/tmptmf_dcqw/oracle.json
+
+Oracle: 100 scenarios, 111 terminal signatures
+exit 0
+
+Runner --out output matches stdout JSON byte for byte.
+
+$ npm test -- --run
+
+> fill-envelope@0.1.0 test
+> vitest --run
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t006
+
+ ✓ tests/core/validate.test.ts (35 tests) 88ms
+ ✓ tests/core/transitions.test.ts (22 tests) 80ms
+ ✓ tests/core/search.test.ts (24 tests) 319ms
+ ✓ tests/core/critical-levels.test.ts (5 tests) 10ms
+ ✓ tests/core/oracle-parity.test.ts (103 tests) 925ms
+
+ Test Files  5 passed (5)
+      Tests  189 passed (189)
+   Start at  18:34:11
+   Duration  4.24s (transform 1.62s, setup 0ms, collect 2.85s, tests 1.42s, environment 1ms, prepare 2.14s)
+exit 0
+
+$ npm run build
+
+> fill-envelope@0.1.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.32 kB │ gzip:  0.23 kB
+dist/assets/index-u3u8rWzU.js  193.17 kB │ gzip: 60.60 kB
+✓ built in 2.71s
+exit 0

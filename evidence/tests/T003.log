@@ -1,0 +1,21 @@
+2026-12-12T18:17:28Z
+/home/hatch/workspace/p047-establishment-t001
+dc29a11204695f35e1b240cdabfe177387edd65b
+
+$ npm test -- --run tests/core/critical-levels.test.ts
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/core/critical-levels.test.ts
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t001
+
+ ✓ tests/core/critical-levels.test.ts (5 tests) 7ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  18:17:28
+   Duration  1.11s (transform 155ms, setup 0ms, collect 100ms, tests 7ms, environment 0ms, prepare 237ms)
+
+
+exit=0

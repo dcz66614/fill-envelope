@@ -1,0 +1,71 @@
+2026-12-12T18:21:48Z
+/home/hatch/workspace/p047-establishment-t001
+21cda48b575500cbe9d5bbc56aa9b36fe719e263
+
+$ npm test -- --run tests/core/search.test.ts
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/core/search.test.ts
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t001
+
+ ✓ tests/core/search.test.ts (22 tests) 89ms
+
+ Test Files  1 passed (1)
+      Tests  22 passed (22)
+   Start at  18:21:49
+   Duration  1.53s (transform 437ms, setup 0ms, collect 530ms, tests 89ms, environment 0ms, prepare 230ms)
+
+
+exit=0
+
+$ npm test -- --run
+
+> fill-envelope@0.1.0 test
+> vitest --run
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t001
+
+ ✓ tests/core/validate.test.ts (35 tests) 24ms
+ ✓ tests/core/transitions.test.ts (22 tests) 85ms
+ ✓ tests/core/search.test.ts (22 tests) 225ms
+ ✓ tests/core/critical-levels.test.ts (5 tests) 12ms
+
+ Test Files  4 passed (4)
+      Tests  84 passed (84)
+   Start at  18:21:52
+   Duration  2.39s (transform 1.33s, setup 0ms, collect 2.20s, tests 346ms, environment 1ms, prepare 842ms)
+
+
+exit=0
+
+$ npm run typecheck
+
+> fill-envelope@0.1.0 typecheck
+> tsc --noEmit
+
+
+exit=0
+
+$ npm run build
+
+> fill-envelope@0.1.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.32 kB │ gzip:  0.23 kB
+dist/assets/index-u3u8rWzU.js  193.17 kB │ gzip: 60.60 kB
+✓ built in 3.19s
+
+exit=0
+
+$ scan
+rg exit=1
+
+exit=0
