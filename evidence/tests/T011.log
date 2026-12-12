@@ -1,0 +1,25 @@
+
+> fill-envelope@0.1.0 typecheck
+> tsc --noEmit
+
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/io tests/ui
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t008
+
+ ✓ tests/ui/envelope-panel.test.tsx (2 tests) 489ms
+   ✓ shows FE-C gross P&L, ambiguity, fill ranges and actual-fill truth  379ms
+ ✓ tests/ui/event-graph.test.tsx (3 tests) 1388ms
+   ✓ shows the FE-C worst witness in event step order and switches paths  1102ms
+ ✓ tests/ui/input.test.tsx (3 tests) 2222ms
+   ✓ loads the FE-C bar and pending STOP order  1195ms
+   ✓ marks the displayed result stale after editing an input  811ms
+ ✓ tests/io/json.test.ts (4 tests) 193ms
+
+ Test Files  4 passed (4)
+      Tests  12 passed (12)
+   Start at  18:46:14
+   Duration  9.49s (transform 2.18s, setup 0ms, collect 5.51s, tests 4.29s, environment 10.67s, prepare 1.47s)
+

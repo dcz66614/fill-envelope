@@ -1,0 +1,3332 @@
+[
+  {
+    "id": "S001",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "FE-C",
+        "open": "100",
+        "high": "105",
+        "low": "95",
+        "close": "100",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "1",
+          "triggerPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "99",
+          "takeProfitPrice": "104"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S002",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S002",
+        "open": "99",
+        "high": "103",
+        "low": "95",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "99",
+          "takeProfitPrice": "108"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S003",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S003",
+        "open": "98",
+        "high": "105",
+        "low": "92",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "105"
+        },
+        "bracket": {
+          "stopPrice": "99",
+          "takeProfitPrice": "110"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S004",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S004",
+        "open": "96",
+        "high": "104",
+        "low": "90",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "1",
+          "triggerPrice": "92"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S005",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S005",
+        "open": "104",
+        "high": "107",
+        "low": "104",
+        "close": "104",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "1"
+        },
+        "bracket": {
+          "stopPrice": "106",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S006",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S006",
+        "open": "100",
+        "high": "103",
+        "low": "96",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "97"
+        },
+        "bracket": {
+          "takeProfitPrice": "95"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S007",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S007",
+        "open": "99",
+        "high": "103",
+        "low": "95",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "104"
+        },
+        "bracket": {
+          "stopPrice": "110",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S008",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S008",
+        "open": "103",
+        "high": "108",
+        "low": "100",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "3",
+          "triggerPrice": "110"
+        },
+        "bracket": {
+          "stopPrice": "115",
+          "takeProfitPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S009",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S009",
+        "open": "98",
+        "high": "101",
+        "low": "91",
+        "close": "95",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "2",
+          "triggerPrice": "94"
+        },
+        "bracket": {
+          "stopPrice": "88",
+          "takeProfitPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S010",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S010",
+        "open": "103",
+        "high": "110",
+        "low": "99",
+        "close": "99",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "1",
+          "entryPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S011",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S011",
+        "open": "98",
+        "high": "100",
+        "low": "98",
+        "close": "100",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "98"
+        },
+        "bracket": {
+          "stopPrice": "103",
+          "takeProfitPrice": "91"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S012",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S012",
+        "open": "97",
+        "high": "100",
+        "low": "92",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "97"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S013",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S013",
+        "open": "99",
+        "high": "106",
+        "low": "94",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "1",
+          "triggerPrice": "106"
+        },
+        "bracket": {
+          "stopPrice": "109"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S014",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S014",
+        "open": "104",
+        "high": "107",
+        "low": "103",
+        "close": "103",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "106"
+        },
+        "bracket": {
+          "takeProfitPrice": "101"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S015",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S015",
+        "open": "103",
+        "high": "110",
+        "low": "102",
+        "close": "103",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "3",
+          "triggerPrice": "100"
+        },
+        "bracket": {
+          "stopPrice": "105",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S016",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S016",
+        "open": "95",
+        "high": "99",
+        "low": "93",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "3",
+          "triggerPrice": "97"
+        },
+        "bracket": {
+          "stopPrice": "102",
+          "takeProfitPrice": "94"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S017",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S017",
+        "open": "95",
+        "high": "95",
+        "low": "92",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "92"
+        },
+        "bracket": {
+          "stopPrice": "87",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S018",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S018",
+        "open": "103",
+        "high": "107",
+        "low": "100",
+        "close": "104",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "105"
+        },
+        "bracket": {
+          "stopPrice": "99",
+          "takeProfitPrice": "109"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S019",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S019",
+        "open": "105",
+        "high": "105",
+        "low": "100",
+        "close": "100",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S020",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S020",
+        "open": "101",
+        "high": "105",
+        "low": "94",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "106"
+        },
+        "bracket": {
+          "stopPrice": "109",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S021",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S021",
+        "open": "103",
+        "high": "110",
+        "low": "102",
+        "close": "103",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "110"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S022",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S022",
+        "open": "95",
+        "high": "101",
+        "low": "91",
+        "close": "95",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "SELL",
+          "quantity": "2"
+        },
+        "bracket": {
+          "stopPrice": "103",
+          "takeProfitPrice": "87"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S023",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S023",
+        "open": "103",
+        "high": "111",
+        "low": "100",
+        "close": "109",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "SELL",
+          "quantity": "3"
+        },
+        "bracket": {
+          "stopPrice": "109",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S024",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S024",
+        "open": "98",
+        "high": "105",
+        "low": "92",
+        "close": "104",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "1",
+          "triggerPrice": "93"
+        },
+        "bracket": {
+          "stopPrice": "87",
+          "takeProfitPrice": "100"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S025",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S025",
+        "open": "95",
+        "high": "101",
+        "low": "91",
+        "close": "92",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "97",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S026",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S026",
+        "open": "97",
+        "high": "97",
+        "low": "95",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "97"
+        },
+        "bracket": {
+          "stopPrice": "92",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S027",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S027",
+        "open": "99",
+        "high": "107",
+        "low": "96",
+        "close": "106",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "102"
+        },
+        "bracket": {
+          "takeProfitPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S028",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S028",
+        "open": "95",
+        "high": "102",
+        "low": "90",
+        "close": "99",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "103"
+        },
+        "bracket": {
+          "takeProfitPrice": "104"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S029",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S029",
+        "open": "101",
+        "high": "101",
+        "low": "101",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "107",
+          "takeProfitPrice": "101"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S030",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S030",
+        "open": "97",
+        "high": "99",
+        "low": "96",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "2",
+          "entryPrice": "98"
+        },
+        "bracket": {
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S031",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S031",
+        "open": "105",
+        "high": "109",
+        "low": "103",
+        "close": "103",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "2",
+          "triggerPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "98",
+          "takeProfitPrice": "108"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S032",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S032",
+        "open": "97",
+        "high": "105",
+        "low": "92",
+        "close": "92",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "2",
+          "triggerPrice": "96"
+        },
+        "bracket": {
+          "stopPrice": "91",
+          "takeProfitPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S033",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S033",
+        "open": "101",
+        "high": "106",
+        "low": "101",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "1",
+          "entryPrice": "100"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S034",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S034",
+        "open": "98",
+        "high": "99",
+        "low": "94",
+        "close": "95",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "93",
+          "takeProfitPrice": "109"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S035",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S035",
+        "open": "105",
+        "high": "112",
+        "low": "105",
+        "close": "110",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "111"
+        },
+        "bracket": {
+          "stopPrice": "114",
+          "takeProfitPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S036",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S036",
+        "open": "102",
+        "high": "105",
+        "low": "101",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "SELL",
+          "quantity": "2"
+        },
+        "bracket": {
+          "stopPrice": "103",
+          "takeProfitPrice": "94"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S037",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S037",
+        "open": "98",
+        "high": "103",
+        "low": "90",
+        "close": "93",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "88"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S038",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S038",
+        "open": "96",
+        "high": "97",
+        "low": "93",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "1",
+          "entryPrice": "97"
+        },
+        "bracket": {
+          "stopPrice": "100",
+          "takeProfitPrice": "93"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S039",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S039",
+        "open": "101",
+        "high": "101",
+        "low": "95",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "2",
+          "entryPrice": "97"
+        },
+        "bracket": {
+          "stopPrice": "94",
+          "takeProfitPrice": "104"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S040",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S040",
+        "open": "95",
+        "high": "100",
+        "low": "90",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "2",
+          "triggerPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "102",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S041",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S041",
+        "open": "95",
+        "high": "96",
+        "low": "91",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "2",
+          "entryPrice": "92"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S042",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S042",
+        "open": "104",
+        "high": "108",
+        "low": "96",
+        "close": "104",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "108",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S043",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S043",
+        "open": "99",
+        "high": "100",
+        "low": "94",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "SELL",
+          "quantity": "3"
+        },
+        "bracket": {
+          "stopPrice": "107",
+          "takeProfitPrice": "91"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S044",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S044",
+        "open": "95",
+        "high": "95",
+        "low": "91",
+        "close": "93",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "1",
+          "triggerPrice": "89"
+        },
+        "bracket": {
+          "stopPrice": "94",
+          "takeProfitPrice": "84"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S045",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S045",
+        "open": "97",
+        "high": "104",
+        "low": "96",
+        "close": "103",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "3",
+          "entryPrice": "100"
+        },
+        "bracket": {
+          "stopPrice": "98",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S046",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S046",
+        "open": "96",
+        "high": "104",
+        "low": "96",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "3",
+          "entryPrice": "95"
+        },
+        "bracket": {
+          "stopPrice": "94"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S047",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S047",
+        "open": "101",
+        "high": "108",
+        "low": "97",
+        "close": "98",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "107"
+        },
+        "bracket": {
+          "stopPrice": "108",
+          "takeProfitPrice": "96"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S048",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S048",
+        "open": "105",
+        "high": "105",
+        "low": "101",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S049",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S049",
+        "open": "95",
+        "high": "100",
+        "low": "92",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "3",
+          "entryPrice": "100"
+        },
+        "bracket": {
+          "stopPrice": "92",
+          "takeProfitPrice": "108"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S050",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S050",
+        "open": "104",
+        "high": "108",
+        "low": "101",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "99"
+        },
+        "bracket": {
+          "stopPrice": "95",
+          "takeProfitPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S051",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S051",
+        "open": "99",
+        "high": "102",
+        "low": "95",
+        "close": "98",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "1",
+          "triggerPrice": "94"
+        },
+        "bracket": {
+          "stopPrice": "101"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S052",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S052",
+        "open": "100",
+        "high": "100",
+        "low": "95",
+        "close": "95",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "94"
+        },
+        "bracket": {
+          "stopPrice": "102",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S053",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S053",
+        "open": "105",
+        "high": "110",
+        "low": "105",
+        "close": "107",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "111"
+        },
+        "bracket": {
+          "stopPrice": "114",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S054",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S054",
+        "open": "102",
+        "high": "103",
+        "low": "100",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "2",
+          "triggerPrice": "105"
+        },
+        "bracket": {
+          "stopPrice": "104",
+          "takeProfitPrice": "108"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S055",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S055",
+        "open": "98",
+        "high": "106",
+        "low": "92",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "3",
+          "triggerPrice": "95"
+        },
+        "bracket": {
+          "stopPrice": "99",
+          "takeProfitPrice": "90"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S056",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S056",
+        "open": "105",
+        "high": "111",
+        "low": "100",
+        "close": "100",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "3"
+        },
+        "bracket": {
+          "stopPrice": "102",
+          "takeProfitPrice": "107"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S057",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S057",
+        "open": "105",
+        "high": "105",
+        "low": "105",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "3",
+          "entryPrice": "107"
+        },
+        "bracket": {
+          "stopPrice": "102",
+          "takeProfitPrice": "112"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S058",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S058",
+        "open": "99",
+        "high": "99",
+        "low": "93",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "98"
+        },
+        "bracket": {
+          "stopPrice": "101",
+          "takeProfitPrice": "90"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S059",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S059",
+        "open": "99",
+        "high": "106",
+        "low": "99",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "104",
+          "takeProfitPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S060",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S060",
+        "open": "99",
+        "high": "100",
+        "low": "93",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "95",
+          "takeProfitPrice": "110"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S061",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S061",
+        "open": "96",
+        "high": "102",
+        "low": "92",
+        "close": "98",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "95"
+        },
+        "bracket": {
+          "stopPrice": "90",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S062",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S062",
+        "open": "100",
+        "high": "101",
+        "low": "97",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "2",
+          "entryPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S063",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S063",
+        "open": "102",
+        "high": "109",
+        "low": "96",
+        "close": "108",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "107"
+        },
+        "bracket": {
+          "stopPrice": "111",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S064",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S064",
+        "open": "96",
+        "high": "96",
+        "low": "92",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "3"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S065",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S065",
+        "open": "104",
+        "high": "108",
+        "low": "103",
+        "close": "108",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "1"
+        },
+        "bracket": {
+          "stopPrice": "97",
+          "takeProfitPrice": "112"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S066",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S066",
+        "open": "99",
+        "high": "105",
+        "low": "96",
+        "close": "100",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "106"
+        },
+        "bracket": {
+          "stopPrice": "109",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S067",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S067",
+        "open": "101",
+        "high": "104",
+        "low": "100",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S068",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S068",
+        "open": "97",
+        "high": "97",
+        "low": "90",
+        "close": "91",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "90"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S069",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S069",
+        "open": "100",
+        "high": "104",
+        "low": "100",
+        "close": "104",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "3",
+          "triggerPrice": "106"
+        },
+        "bracket": {
+          "stopPrice": "112",
+          "takeProfitPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S070",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S070",
+        "open": "102",
+        "high": "108",
+        "low": "98",
+        "close": "107",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "SELL",
+          "quantity": "2"
+        },
+        "bracket": {
+          "stopPrice": "101",
+          "takeProfitPrice": "100"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S071",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S071",
+        "open": "97",
+        "high": "97",
+        "low": "94",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "2",
+          "entryPrice": "99"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S072",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S072",
+        "open": "99",
+        "high": "105",
+        "low": "91",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "2",
+          "entryPrice": "107"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S073",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S073",
+        "open": "99",
+        "high": "104",
+        "low": "95",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "96",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S074",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S074",
+        "open": "99",
+        "high": "107",
+        "low": "99",
+        "close": "107",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "1"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S075",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S075",
+        "open": "95",
+        "high": "100",
+        "low": "93",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "3"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S076",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S076",
+        "open": "98",
+        "high": "99",
+        "low": "92",
+        "close": "98",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S077",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S077",
+        "open": "103",
+        "high": "105",
+        "low": "100",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "100"
+        },
+        "bracket": {
+          "stopPrice": "104",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S078",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S078",
+        "open": "95",
+        "high": "97",
+        "low": "93",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "92"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S079",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S079",
+        "open": "105",
+        "high": "105",
+        "low": "101",
+        "close": "101",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "101"
+        },
+        "bracket": {
+          "stopPrice": "107",
+          "takeProfitPrice": "101"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S080",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S080",
+        "open": "105",
+        "high": "112",
+        "low": "98",
+        "close": "106",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "1",
+          "entryPrice": "102"
+        },
+        "bracket": {
+          "stopPrice": "109",
+          "takeProfitPrice": "100"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S081",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S081",
+        "open": "102",
+        "high": "105",
+        "low": "101",
+        "close": "102",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "103"
+        },
+        "bracket": {
+          "stopPrice": "96",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S082",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S082",
+        "open": "99",
+        "high": "100",
+        "low": "96",
+        "close": "96",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "98"
+        },
+        "bracket": {
+          "stopPrice": "104",
+          "takeProfitPrice": "92"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S083",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S083",
+        "open": "105",
+        "high": "110",
+        "low": "98",
+        "close": "104",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "1",
+          "triggerPrice": "109"
+        },
+        "bracket": {
+          "stopPrice": "110",
+          "takeProfitPrice": "105"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S084",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S084",
+        "open": "96",
+        "high": "97",
+        "low": "95",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "1",
+          "entryPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S085",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S085",
+        "open": "96",
+        "high": "98",
+        "low": "90",
+        "close": "93",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "BUY",
+          "quantity": "1",
+          "triggerPrice": "94"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S086",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S086",
+        "open": "99",
+        "high": "99",
+        "low": "98",
+        "close": "98",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "2"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S087",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S087",
+        "open": "97",
+        "high": "97",
+        "low": "94",
+        "close": "95",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "2",
+          "triggerPrice": "95"
+        },
+        "bracket": {
+          "stopPrice": "94",
+          "takeProfitPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S088",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S088",
+        "open": "101",
+        "high": "109",
+        "low": "93",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "3",
+          "triggerPrice": "110"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S089",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S089",
+        "open": "105",
+        "high": "112",
+        "low": "104",
+        "close": "111",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "2",
+          "entryPrice": "110"
+        },
+        "bracket": {
+          "takeProfitPrice": "104"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S090",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S090",
+        "open": "105",
+        "high": "110",
+        "low": "100",
+        "close": "107",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "1"
+        },
+        "bracket": {
+          "stopPrice": "104",
+          "takeProfitPrice": "113"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S091",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S091",
+        "open": "102",
+        "high": "109",
+        "low": "97",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "MARKET",
+          "side": "BUY",
+          "quantity": "1"
+        },
+        "bracket": {
+          "stopPrice": "100",
+          "takeProfitPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S092",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S092",
+        "open": "98",
+        "high": "106",
+        "low": "91",
+        "close": "91",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "1",
+          "triggerPrice": "92"
+        },
+        "bracket": {
+          "stopPrice": "96",
+          "takeProfitPrice": "91"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S093",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S093",
+        "open": "98",
+        "high": "102",
+        "low": "91",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "1",
+          "triggerPrice": "93"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S094",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S094",
+        "open": "103",
+        "high": "106",
+        "low": "98",
+        "close": "99",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "100"
+        },
+        "bracket": {
+          "stopPrice": "107",
+          "takeProfitPrice": "107"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S095",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S095",
+        "open": "105",
+        "high": "109",
+        "low": "99",
+        "close": "103",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "BUY",
+          "quantity": "3",
+          "triggerPrice": "105"
+        },
+        "bracket": {
+          "stopPrice": "97",
+          "takeProfitPrice": "98"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S096",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S096",
+        "open": "104",
+        "high": "105",
+        "low": "100",
+        "close": "105",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "LIMIT",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "106"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S097",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S097",
+        "open": "102",
+        "high": "107",
+        "low": "96",
+        "close": "100",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "1",
+          "entryPrice": "103"
+        },
+        "bracket": {
+          "stopPrice": "101",
+          "takeProfitPrice": "110"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S098",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S098",
+        "open": "101",
+        "high": "104",
+        "low": "97",
+        "close": "97",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "LONG",
+          "quantity": "3",
+          "entryPrice": "96"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S099",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S099",
+        "open": "99",
+        "high": "101",
+        "low": "92",
+        "close": "94",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "PENDING_ENTRY",
+        "entry": {
+          "id": "ENTRY-1",
+          "type": "STOP",
+          "side": "SELL",
+          "quantity": "2",
+          "triggerPrice": "95"
+        },
+        "bracket": {
+          "stopPrice": "93",
+          "takeProfitPrice": "102"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  },
+  {
+    "id": "S100",
+    "request": {
+      "schema": "fill-envelope/v1",
+      "bar": {
+        "id": "S100",
+        "open": "102",
+        "high": "106",
+        "low": "102",
+        "close": "106",
+        "priceScale": 1
+      },
+      "scenario": {
+        "kind": "ACTIVE_POSITION",
+        "position": {
+          "id": "POSITION-1",
+          "side": "SHORT",
+          "quantity": "3",
+          "entryPrice": "101"
+        }
+      },
+      "assumptions": {
+        "intrabarPath": "CONTINUOUS_NO_GAPS",
+        "limitTouch": "ASSUME_FULL_FILL",
+        "partialFills": "DISABLED",
+        "fees": "ZERO",
+        "slippage": "ZERO"
+      }
+    }
+  }
+]

@@ -1,0 +1,20 @@
+
+> fill-envelope@0.1.0 typecheck
+> tsc --noEmit
+
+
+> fill-envelope@0.1.0 test
+> vitest --run tests/ui/event-graph.test.tsx
+
+
+ RUN  v3.2.7 /home/hatch/workspace/p047-establishment-t008
+
+ ✓ tests/ui/event-graph.test.tsx (3 tests) 1478ms
+   ✓ shows the FE-C worst witness in event step order and switches paths  1091ms
+   ✓ renders every graph node and exposes the selected state's order statuses  371ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  18:44:10
+   Duration  7.09s (transform 1.14s, setup 0ms, collect 2.53s, tests 1.48s, environment 2.04s, prepare 326ms)
+

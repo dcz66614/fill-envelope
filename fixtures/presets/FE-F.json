@@ -1,0 +1,32 @@
+{
+  "schema": "fill-envelope/v1",
+  "bar": {
+    "id": "FE-F",
+    "open": "100",
+    "high": "105",
+    "low": "95",
+    "close": "100",
+    "priceScale": 1
+  },
+  "scenario": {
+    "kind": "PENDING_ENTRY",
+    "entry": {
+      "id": "ENTRY-1",
+      "type": "LIMIT",
+      "side": "BUY",
+      "quantity": "1",
+      "triggerPrice": "90"
+    },
+    "bracket": {
+      "stopPrice": "88",
+      "takeProfitPrice": "95"
+    }
+  },
+  "assumptions": {
+    "intrabarPath": "CONTINUOUS_NO_GAPS",
+    "limitTouch": "ASSUME_FULL_FILL",
+    "partialFills": "DISABLED",
+    "fees": "ZERO",
+    "slippage": "ZERO"
+  }
+}
